@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Add Course</title>
+<link rel="stylesheet" href="Add_Course.css" />
+</head>
+<body>
+
+<div class="header">
+<img class="logo" src="https://cdn-icons-png.flaticon.com/512/1197/1197409.png" alt="Code Logo" />
+<div class="header-links">
+<a href="index.html">Home</a>
+<a href="My_Courses.html">My Courses</a>
+<a href="Add_Course.html">Add Course</a>
+<a href="Contact_Us.html">Contact Us</a>
+</div>
+</div>
+
+<main>
+<div class="card-page">
+<div class="card__content">
+<form>
+<div class="form-group">
+<label for="course">Name Course</label>
+<input type="text" id="course" placeholder="Enter course name..">
+</div>
+
+<div class="form-group">
+<label for="instructor">Instructor</label>
+<input type="text" id="instructor" placeholder="Enter instructor name..">
+</div>
+
+<div class="form-group">
+<label for="credit">Credit Hours</label>
+<input type="number" id="credit" min="1" max="6" value="3">
+</div>
+
+<div class="form-group">
+<label for="note">Note</label>
+<textarea id="note" placeholder="Enter your note.."></textarea>
+</div>
+
+<button type="submit" class="send">Add Course</button>
+</form>
+</div>
+</div>
+</main>
+
+<footer class="footer">
+<p>© 2026 Ahmed - FCAI. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
